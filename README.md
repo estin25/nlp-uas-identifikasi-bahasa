@@ -48,7 +48,7 @@ Angka lengkap: `results/v1.0/hasil_evaluasi.csv`.
 Python 3.12+ disarankan (diuji pada 3.13).
 
 ```bash
-git clone <URL-REPOSITORI>
+git clone https://github.com/estin25/nlp-uas-identifikasi-bahasa
 cd nlp-uas-identifikasi-bahasa
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
