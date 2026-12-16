@@ -1,0 +1,25 @@
+id,lang,text,prediksi,keyakinan,benar,status
+1,ban,Tiang jagi ka pasar mablanja sayur,ban,0.64,True,yakin
+2,ban,Becik pesan jaja ne tiang demen,ban,0.998,True,yakin
+3,ban,Suba sanja ayo mulih malu,ban,0.861,True,yakin
+4,ban,Cuaca jani panes pesan,ban,0.718,True,yakin
+5,ban,Tiang tusing uning ring tongos punika,ban,1.0,True,yakin
+6,ban,Dija iraga jagi ngajeng sore ne,ban,0.964,True,yakin
+7,jav,Sesuk esuk aku kudu mangkat kerja,jav,0.906,True,yakin
+8,jav,Panganane enak banget aku seneng tenan,jav,1.0,True,yakin
+9,jav,Dalane macet banget dina iki,jav,0.936,True,yakin
+10,jav,Aku ora ngerti arep mangan apa,jav,0.997,True,yakin
+11,jav,Wis wengi ayo mulih wae,jav,0.781,True,yakin
+12,jav,Udane deres banget aja metu sik,jav,0.528,True,yakin
+13,sun,Kuring hayang dahar mie ayam isukan,sun,0.595,True,yakin
+14,sun,Cuacana panas pisan dinten ieu,sun,0.991,True,yakin
+15,sun,Dimana tempat meser buku anu mirah,sun,0.874,True,yakin
+16,sun,Hatur nuhun parantos ngabantosan abdi,sun,0.999,True,yakin
+17,sun,Teu apal kudu kamana ayeuna,sun,0.998,True,yakin
+18,sun,Kadieu urang ulin ka alun-alun,sun,0.842,True,yakin
+19,ind,Besok pagi saya harus berangkat kerja,ind,0.986,True,yakin
+20,ind,Makanannya enak sekali saya suka,ind,0.998,True,yakin
+21,ind,Jalanan macet parah hari ini,ind,0.931,True,yakin
+22,ind,Saya tidak tahu mau makan apa,ind,1.0,True,yakin
+23,ind,Sudah malam ayo kita pulang saja,ind,0.904,True,yakin
+24,ind,Hujan deras sekali jangan keluar dulu,ind,0.714,True,yakin

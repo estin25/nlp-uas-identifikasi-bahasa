@@ -1,0 +1,8 @@
+waktu_utc,event,id_prediksi,versi_model,ambang,panjang_karakter,jumlah_kata,status,label_prediksi,keyakinan,waktu_respons_ms,umpan_balik,label_koreksi,catatan
+2026-12-16T01:29:44+00:00,prediksi,f9223e83,v1.0,0.5,34,6,yakin,ban,0.6401,2.17,,,
+2026-12-16T01:29:46+00:00,umpan_balik,f9223e83,v1.0,,,,,,,,benar,,
+2026-12-16T01:29:48+00:00,prediksi,4cc987ed,v1.0,0.5,0,0,ditolak,,,0.03,,,Teks kosong. Ketik satu kalimat atau frasa terlebih dahulu.
+2026-12-16T01:29:50+00:00,prediksi,4a91be76,v1.0,0.5,9,2,ragu,jav,0.3997,1.18,,,
+2026-12-16T01:29:53+00:00,umpan_balik,4a91be76,v1.0,,,,,,,,salah,ind,
+2026-12-16T01:29:55+00:00,prediksi,1884f896,v1.0,0.5,37,5,yakin,sun,0.9985,1.05,,,
+2026-12-16T01:29:57+00:00,prediksi,d9184d2a,v1.0,0.5,9,2,ditolak,,,0.02,,,Teks harus memuat minimal 3 huruf (bukan hanya angka atau simbol).

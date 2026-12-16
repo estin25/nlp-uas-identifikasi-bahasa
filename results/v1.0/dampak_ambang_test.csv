@@ -1,0 +1,5 @@
+versi_model,kondisi,ambang,n,akurasi_sebelum,cakupan_sesudah,akurasi_dijawab_sesudah,tidak_yakin,salah_dicegah,benar_ikut_tidak_dijawab,salah_tetap_lolos
+v1.0,penuh,0.5,400,0.9975,0.9875,1.0,5,1,4,0
+v1.0,8 kata,0.5,400,0.985,0.9575,1.0,17,6,11,0
+v1.0,5 kata,0.5,400,0.925,0.89,0.9662921348314607,44,18,26,12
+v1.0,3 kata,0.5,400,0.8475,0.81,0.9320987654320988,76,39,37,22

@@ -1,0 +1,93 @@
+versi_model,kondisi,id,bahasa_asli,prediksi,keyakinan,teks
+v1.0,penuh,210,ban,ind,0.378,Panglimbakan kilang lengis pt pertamina serap 20 tali lebih tenaga kerja.
+v1.0,5 kata,30,sun,ind,0.467,Kebon teh walini aya di
+v1.0,5 kata,70,ban,sun,0.691,Dina wengi kirang langkung galah
+v1.0,5 kata,70,jav,ind,0.444,Mbengi sekitar jam pituan dijak
+v1.0,5 kata,101,ban,jav,0.444,Rasane sih kok harga kaki
+v1.0,5 kata,120,ind,sun,0.466,"Positif: Harga murah, rasa lumayan,"
+v1.0,5 kata,139,ban,ind,0.363,Kapal km fungka permata v
+v1.0,5 kata,139,jav,ind,0.363,Kapal km fungka permata v
+v1.0,5 kata,139,sun,ind,0.363,Kapal km fungka permata v
+v1.0,5 kata,210,ban,jav,0.357,Panglimbakan kilang lengis pt pertamina
+v1.0,5 kata,210,sun,ind,0.62,perluasan kilang minyak pt pertamina
+v1.0,5 kata,215,ban,jav,0.401,Traveloka malu liburan lantas wkwkwkwk
+v1.0,5 kata,215,ind,sun,0.278,Traveloka dulu liburan kemudian wkwkwkwk
+v1.0,5 kata,289,sun,ind,0.382,Lamun ka Semarang kedah tuang
+v1.0,5 kata,365,sun,jav,0.732,Mangga konfirmasi kanggo pangiriman ka
+v1.0,5 kata,486,ind,ban,0.499,Keripik singkong itu makanan ringan
+v1.0,5 kata,499,sun,jav,0.588,"Nganggo konci duplikat, bank bri"
+v1.0,5 kata,534,ban,ind,0.529,Untuk nak jogja sih koh
+v1.0,5 kata,559,sun,ind,0.613,Jual hayam bakar Taliwang tapi
+v1.0,5 kata,626,ban,ind,0.543,Simalu mai ento merayakan kelulusan
+v1.0,5 kata,636,sun,ind,0.622,Sambelna moal aya di tempat
+v1.0,5 kata,713,ind,ban,0.428,"Diajakin teman waktu masih kuliah,"
+v1.0,5 kata,741,ind,jav,0.488,"Wah enak banget, sate yang"
+v1.0,5 kata,767,ind,ban,0.606,"Fasilitas oke, anak sangat riang,"
+v1.0,5 kata,822,sun,jav,0.413,Bandung kakoncara salaku tempat produksi
+v1.0,5 kata,829,ind,jav,0.528,"Aku pernah instal traveloka, tapi"
+v1.0,5 kata,866,sun,ban,0.42,"Hai angga, jang panerbitan tiket"
+v1.0,5 kata,899,ban,jav,0.538,Kamarne mabo roko. Sprai sing
+v1.0,5 kata,947,ban,ind,0.739,Rumah makan nusa indah jani
+v1.0,5 kata,978,ind,sun,0.315,Nasi goreng thailand di harga
+v1.0,5 kata,989,sun,ind,0.345,Rumah makan nu make konsep
+v1.0,3 kata,30,ban,sun,0.376,Abian teh walini
+v1.0,3 kata,30,sun,jav,0.381,Kebon teh walini
+v1.0,3 kata,44,ban,jav,0.476,Wah niki pateh
+v1.0,3 kata,60,ind,ban,0.378,Pakek telkomsel pengin
+v1.0,3 kata,70,ban,sun,0.702,Dina wengi kirang
+v1.0,3 kata,72,ban,ind,0.765,Alih di buka
+v1.0,3 kata,120,ind,sun,0.433,"Positif: Harga murah,"
+v1.0,3 kata,139,ban,sun,0.354,Kapal km fungka
+v1.0,3 kata,139,ind,sun,0.354,Kapal km fungka
+v1.0,3 kata,139,jav,sun,0.354,Kapal km fungka
+v1.0,3 kata,210,ban,jav,0.571,Panglimbakan kilang lengis
+v1.0,3 kata,210,jav,ban,0.62,Kilang lenga sing
+v1.0,3 kata,210,sun,ind,0.699,perluasan kilang minyak
+v1.0,3 kata,215,ban,sun,0.285,Traveloka malu liburan
+v1.0,3 kata,215,ind,sun,0.347,Traveloka dulu liburan
+v1.0,3 kata,259,sun,ban,0.383,Kanyataan yen urang
+v1.0,3 kata,265,sun,ban,0.726,Punten enggal tindak
+v1.0,3 kata,280,sun,ban,0.456,Bingung bade tuang
+v1.0,3 kata,289,jav,ban,0.388,Lak nyang semarang
+v1.0,3 kata,312,ban,ind,0.307,Ubat tanpa resep
+v1.0,3 kata,312,ind,jav,0.336,Obat tanpa resep
+v1.0,3 kata,312,sun,jav,0.336,Obat tanpa resep
+v1.0,3 kata,351,ind,jav,0.348,Penasaran ingin dicoba
+v1.0,3 kata,351,jav,ban,0.367,Penasaran pinggin dijajal
+v1.0,3 kata,365,sun,jav,0.838,Mangga konfirmasi kanggo
+v1.0,3 kata,371,sun,jav,0.433,Emosi ku gojek
+v1.0,3 kata,408,ind,sun,0.378,Macet di mana-mana
+v1.0,3 kata,432,ban,sun,0.473,Lokasi di duur
+v1.0,3 kata,486,ban,jav,0.486,Keripik sela nike
+v1.0,3 kata,486,ind,jav,0.675,Keripik singkong itu
+v1.0,3 kata,499,jav,sun,0.397,"Nganggoa kunci duplikat,"
+v1.0,3 kata,499,sun,jav,0.544,"Nganggo konci duplikat,"
+v1.0,3 kata,534,ban,ind,0.505,Untuk nak jogja
+v1.0,3 kata,543,ind,sun,0.282,Parkiran susah bener
+v1.0,3 kata,559,sun,ind,0.741,Jual hayam bakar
+v1.0,3 kata,617,sun,jav,0.603,Kanggo manggihan batagor
+v1.0,3 kata,668,sun,jav,0.448,Rek ambek ka
+v1.0,3 kata,687,ind,jav,0.459,"Kesel lah, mana"
+v1.0,3 kata,741,ind,jav,0.906,"Wah enak banget,"
+v1.0,3 kata,761,jav,ban,0.4,"Yen didelok-delok, sandiaga"
+v1.0,3 kata,767,ind,jav,0.546,"Fasilitas oke, anak"
+v1.0,3 kata,767,sun,jav,0.298,"Fasilitas oke, murangkalih"
+v1.0,3 kata,822,jav,ind,0.382,Bandung terkenal dadi
+v1.0,3 kata,822,sun,jav,0.734,Bandung kakoncara salaku
+v1.0,3 kata,823,sun,ban,0.504,Percanten keneh ka
+v1.0,3 kata,829,ind,jav,0.702,Aku pernah instal
+v1.0,3 kata,866,sun,ban,0.613,"Hai angga, jang"
+v1.0,3 kata,867,ban,sun,0.379,Smasung galaxy s
+v1.0,3 kata,867,ind,sun,0.489,Samsung galaxy s
+v1.0,3 kata,867,jav,sun,0.489,Samsung galaxy s
+v1.0,3 kata,884,jav,sun,0.495,Rasa panganan biasa
+v1.0,3 kata,884,sun,ban,0.42,Rasa kadaangan biasa
+v1.0,3 kata,899,ban,jav,0.448,Kamarne mabo roko.
+v1.0,3 kata,901,jav,ban,0.489,Kuota dadi entek
+v1.0,3 kata,924,ind,sun,0.441,Mi nya mirip
+v1.0,3 kata,924,jav,ban,0.726,Mi ne mirip
+v1.0,3 kata,947,ban,ind,0.727,Rumah makan nusa
+v1.0,3 kata,947,sun,ind,0.727,Rumah makan nusa
+v1.0,3 kata,978,ind,jav,0.371,Nasi goreng thailand
+v1.0,3 kata,978,sun,ban,0.357,Sangu goreng thailand
+v1.0,3 kata,989,sun,ind,0.71,Rumah makan nu

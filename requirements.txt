@@ -1,0 +1,10 @@
+# Dependensi Project UAS NLP (pipeline offline + online). Python >= 3.11 (disarankan 3.12+).
+# scikit-learn dan joblib DIKUNCI persis: berkas model (.joblib) hanya dijamin
+# dapat dimuat pada versi yang sama dengan saat dilatih.
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.40   # aplikasi online lokal (dipasang pada hari 3)

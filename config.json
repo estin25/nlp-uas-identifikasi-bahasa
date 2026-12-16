@@ -1,0 +1,157 @@
+{
+  "seed": 42,
+  "dataset": {
+    "nama": "NusaX-Senti",
+    "sumber": "https://github.com/IndoNLP/nusax",
+    "lisensi_data": "CC-BY-SA",
+    "target": "lang",
+    "split": {
+      "train": 3200,
+      "validation": 400,
+      "test": 400
+    },
+    "metode_split": "per ID unik, seed 42 (identik dengan UTS)",
+    "baris_dikeluarkan": [
+      {
+        "id": 778,
+        "lang": "sun",
+        "split": "train",
+        "alasan": "galat sumber '#ERROR!' (bukan kalimat bahasa)"
+      }
+    ],
+    "n_train_dipakai": 3199
+  },
+  "lingkungan": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "model": {
+    "v1.0": {
+      "versi_model": "v1.0",
+      "tanggal_dibuat": "2026-12-16",
+      "preprocessing": {
+        "versi": "v3",
+        "fungsi": "src/common.py::preprocess",
+        "kandidat": [
+          "v2",
+          "v3"
+        ],
+        "pembanding_sebelum_perbaikan": "v1"
+      },
+      "vectorizer": {
+        "analyzer": "char_wb",
+        "ngram_range": [
+          1,
+          4
+        ],
+        "min_df": 2,
+        "sublinear_tf": true,
+        "norm": "l2",
+        "lowercase": false
+      },
+      "n_fitur": 15492,
+      "model_terpilih": {
+        "jenis": "Logistic Regression (baseline)",
+        "berkas": "models/v1.0/model.joblib",
+        "C": 10.0
+      },
+      "baseline": {
+        "jenis": "Logistic Regression (baseline)",
+        "C": 10.0,
+        "berkas": "models/v1.0/model_baseline_lr.joblib"
+      },
+      "pembanding": {
+        "jenis": "LinearSVC (pembanding)",
+        "C": 1.0,
+        "berkas": "models/v1.0/model_pembanding_svc.joblib"
+      },
+      "aturan_seleksi": "urut: macro-F1 validation penuh, rata-rata macro-F1 validation dipotong 3 & 5 kata, C terkecil; seri antar-model -> Logistic Regression; model akhir dilatih pada train saja",
+      "grid_C": {
+        "lr": [
+          0.1,
+          1,
+          10,
+          100
+        ],
+        "svc": [
+          0.01,
+          0.1,
+          1,
+          10
+        ]
+      },
+      "skor_validasi_terpilih": {
+        "f1_val": 1.0,
+        "f1_val_3kata": 0.8627,
+        "f1_val_5kata": 0.9175
+      },
+      "test_digunakan_untuk_seleksi": false,
+      "ambang_keyakinan": {
+        "nilai": 0.5,
+        "aturan": "ambang terkecil dengan akurasi-dijawab >= 0.95 pada validation teks pendek (3 & 5 kata)",
+        "validation": {
+          "akurasi_dijawab_pendek": 0.9537,
+          "cakupan_pendek": 0.8363,
+          "akurasi_dijawab_penuh": 1.0,
+          "cakupan_penuh": 0.9725
+        },
+        "test_digunakan": false
+      }
+    }
+  },
+  "versi_aktif": "v1.0",
+  "eksperimen_ditolak": {
+    "v1.1": {
+      "gagasan": "augmentasi jendela kata acak + n-gram karakter 1-5 untuk teks pendek",
+      "konfigurasi_terpilih_cv": {
+        "n_aug": 4,
+        "ngram": [
+          1,
+          5
+        ],
+        "C": 10.0
+      },
+      "cv_train_5fold": {
+        "v1.0_config": {
+          "f1_penuh": 0.9878,
+          "f1_3kata": 0.8427,
+          "f1_5kata": 0.9186
+        },
+        "v1.1_config": {
+          "f1_penuh": 0.9906,
+          "f1_3kata": 0.8851,
+          "f1_5kata": 0.9506
+        }
+      },
+      "validation": {
+        "v1.0": {
+          "f1_penuh": 1.0,
+          "f1_3kata": 0.8627,
+          "f1_5kata": 0.9175,
+          "f1_pendek": 0.8901
+        },
+        "v1.1": {
+          "f1_penuh": 0.9901,
+          "f1_3kata": 0.8724,
+          "f1_5kata": 0.9427,
+          "f1_pendek": 0.9075
+        }
+      },
+      "aturan": {
+        "naik_min_skor_pendek": 0.02,
+        "turun_maks_f1_penuh": 0.005
+      },
+      "hasil": {
+        "naik_skor_pendek": 0.0174,
+        "turun_f1_penuh": 0.0099
+      },
+      "keputusan": "ditolak oleh aturan penerimaan; v1.0 tetap aktif",
+      "catatan": "skor validation v1.0 (1,000) optimistik karena v1.0 dipilih memakai validation yang sama; perlu data uji baru yang lebih besar untuk menilai v1.1 secara adil",
+      "test_digunakan": false
+    }
+  }
+}
